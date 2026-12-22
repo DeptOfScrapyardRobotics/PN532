@@ -14,4 +14,3 @@
 .unlazy/locks/
 .unlazy-hook-state.json
 composer.lock
-/bench/vendor/
